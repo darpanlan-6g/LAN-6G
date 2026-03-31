@@ -1,0 +1,4 @@
+ServiceType,NumFlows,AvgThroughput_Mbps,AvgLatency_ms,PacketLoss_%,QoS_Met,Notes
+URLLC,3,N/A,77.2231,6.26316,No,FR3_UltraLowLatency
+eMBB,3,9.8285,N/A,6.94386,No,FR3_HighBandwidth
+mMTC,6,N/A,N/A,4.5614,Yes,FR3_MassiveIoT

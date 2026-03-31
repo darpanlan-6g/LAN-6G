@@ -1,0 +1,7 @@
+Metric,LTE_Value,THz_Scaled_Value,Scaling_Factor,Unit
+Frequency,2.6,100,38.4615,GHz
+Bandwidth,20,10,500,MHz/GHz
+Throughput,0.000776832,0.0310733,40,Gbps
+Latency,10.0824,0.252059,0.025,ms/us
+Packets,680,680,1.0,count
+PacketLoss,99.9915,99.9915,1.0,percent
